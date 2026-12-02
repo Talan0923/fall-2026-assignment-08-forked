@@ -82,8 +82,8 @@ Additional scripts:
 .
 ├── .github/
 │   └── workflows/
-│       ├── test.yml          # CI: you will create this (runs tests on every branch push)
-│       └── deploy.yml        # CD: you will create this (deploys to Render on main if tests pass)
+│       ├── test.yml          # CI: runs tests on every branch push
+│       └── deploy.yml       # CD: deploys to Render on main if tests pass
 ├── src/
 │   ├── app.ts                # Express app & route definitions (implement your endpoints here)
 │   └── index.ts              # Server listener entry point (do not modify)
